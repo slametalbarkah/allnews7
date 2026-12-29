@@ -1,0 +1,29 @@
+{
+  "generated_at": "2026-12-29T17:37:22+07:00",
+  "total_articles": 10000,
+  "by_category": {
+    "General": 9736,
+    "AI & Tech": 32,
+    "Hardware & Chips": 35,
+    "EV & Auto": 14,
+    "Gadgets": 109,
+    "Business & Policy": 74
+  },
+  "top_sources": {
+    "Co": 232,
+    "Com": 182,
+    "Eater": 98,
+    "Pizzatoday": 19,
+    "Org": 17,
+    "Food-safety": 15,
+    "Plantbasednews": 15,
+    "Girlcarnivore": 15,
+    "Miakouppa": 15,
+    "Cookedandloved": 15,
+    "Simplystacie": 15,
+    "Cleancookingcaitlin": 15,
+    "Queenketo": 15,
+    "101cookbooks": 15,
+    "Nypost": 15
+  }
+}
